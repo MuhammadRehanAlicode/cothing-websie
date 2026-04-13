@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Clothing Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50 px-8 py-4">
+  <div class="max-w-7xl mx-auto backdrop-blur-md bg-white/70 border border-white/20 rounded-2xl px-8 py-4 flex justify-between items-center shadow-[0_8px_32px_0_rgba(31,38,135,0.07)]">
+    
+    <h1 class="text-2xl font-black tracking-tighter text-gray-900 uppercase">
+      Style<span class="text-indigo-600">Hub</span>
+    </h1>
+
+    <ul class="hidden md:flex gap-10 items-center text-sm font-semibold uppercase tracking-widest text-gray-600">
+      <li><a href="#Home" class="hover:text-black transition-all duration-300 relative group">Home<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-black transition-all duration-300 group-hover:w-full"></span></a></li>
+      <li><a href="#Shop" class="hover:text-black transition-all duration-300 relative group">Shop<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-black transition-all duration-300 group-hover:w-full"></span></a></li>
+      <li><a href="#Collection" class="hover:text-black transition-all duration-300 relative group">Collection<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-black transition-all duration-300 group-hover:w-full"></span></a></li>
+      <li><a href="#Contact" class="hover:text-black transition-all duration-300 relative group">Contact<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-black transition-all duration-300 group-hover:w-full"></span></a></li>
+    </ul>
+
+    <div class="flex items-center gap-5">
+      <button class="text-gray-700 hover:scale-110 transition-transform">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+      </button>
+      <a href="#" class="bg-black text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-tighter hover:bg-gray-800 transition-colors shadow-lg active:scale-95 duration-200">
+        Account
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="Home" class="relative min-h-screen flex items-center bg-[#0a0a0a] overflow-hidden pt-32">
+  
+  <div class="absolute left-10 hidden lg:block">
+    <span class="rotate-180 [writing-mode:vertical-lr] text-[10px] tracking-[1em] uppercase text-zinc-600 font-bold border-r border-zinc-800 pr-4">
+      StyleHub // Edition 2026
+    </span>
+  </div>
+
+  <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+    
+    <div class="z-10 space-y-8">
+      <div class="inline-block px-3 py-1 border border-zinc-800 bg-zinc-900/50 rounded-full">
+        <p class="text-[10px] text-zinc-400 uppercase tracking-[0.4em] font-medium">New Arrival</p>
+      </div>
+
+      <h2 class="text-6xl md:text-8xl font-black text-white tracking-tighter leading-none">
+        DARK <br/> <span class="text-transparent stroke-text">SOUL</span>
+      </h2>
+
+      <p class="text-zinc-500 text-lg max-w-sm leading-relaxed">
+        Premium essentials crafted for the shadows. Minimalist design meets maximum comfort in our latest midnight drop.
+      </p>
+
+      <div class="flex items-center gap-8">
+        <button class="relative group overflow-hidden bg-white text-black px-12 py-4 rounded-full transition-all duration-500 hover:pr-16">
+          <span class="font-black uppercase italic tracking-tighter">Shop Now</span>
+          <span class="absolute right-5 opacity-0 group-hover:opacity-100 transition-all duration-300">→</span>
+        </button>
+        
+        <a href="#" class="text-zinc-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest border-b border-zinc-800 pb-1">
+          Lookbook
+        </a>
+      </div>
+    </div>
+
+    <div class="relative group hidden lg:block">
+      <div class="absolute -inset-4 bg-gradient-to-tr from-zinc-800/20 to-transparent rounded-3xl blur-2xl"></div>
+      
+      <div class="relative rounded-2xl overflow-hidden border border-zinc-800">
+        <img 
+          src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" 
+          class="w-full grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
+          alt="Dark Fashion"
+        >
+        
+        <div class="absolute bottom-6 left-6 right-6 backdrop-blur-xl bg-black/40 border border-white/10 p-6 rounded-xl">
+          <div class="flex justify-between items-center">
+            <div>
+              <p class="text-zinc-400 text-xs uppercase tracking-tighter">Material</p>
+              <p class="text-white font-bold">100% Organic Cotton</p>
+            </div>
+            <div class="text-right">
+              <p class="text-zinc-400 text-xs uppercase tracking-tighter">Origin</p>
+              <p class="text-white font-bold">Italy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .stroke-text {
+    -webkit-text-stroke: 1px #444;
+  }
+  
+  h2 span:hover {
+    -webkit-text-stroke: 1px #fff;
+    transition: 0.5s;
+  }
+</style>
+
+<!-- SECTION 1: FEATURED PRODUCTS -->
+<section id="Shop"  class="py-24 px-6 md:px-12 bg-neutral-50">
+  
+  <div class="max-w-7xl mx-auto mb-16 flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-neutral-200 pb-8">
+    <h2 class="text-4xl md:text-5xl font-extrabold text-neutral-950 tracking-tighter">
+      Featured <br/> Pieces
+    </h2>
+    <p class="text-neutral-600 max-w-md text-sm md:text-base">
+      Curated styles crafted for distinction. Discover the foundational pieces of the modern wardrobe, designed for elegance that endures.
+    </p>
+  </div>
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-16">
+    
+    <div class="group cursor-pointer">
+      <div class="relative overflow-hidden aspect-[3/4] rounded-sm mb-5">
+        <img 
+          src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=600&auto=format&fit=crop" 
+          alt="Premium Casual Shirt" 
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <button class="w-full bg-white text-neutral-950 py-3 text-xs font-bold uppercase tracking-widest rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75 hover:bg-neutral-200">
+            Add to Bag
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-between items-start gap-4">
+        <h3 class="text-sm font-semibold text-neutral-800 uppercase tracking-wider leading-relaxed">
+          Premium Linen Blend <br/>Casual Shirt
+        </h3>
+        <p class="text-xl font-medium text-neutral-950 lining-nums tracking-tight">$85</p>
+      </div>
+    </div>
+
+    <div class="group cursor-pointer">
+      <div class="relative overflow-hidden aspect-[3/4] rounded-sm mb-5">
+        <img 
+          src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?q=80&w=600&auto=format&fit=crop" 
+          alt="Vintage Denim Jacket" 
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <button class="w-full bg-white text-neutral-950 py-3 text-xs font-bold uppercase tracking-widest rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+            Add to Bag
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-between items-start gap-4">
+        <h3 class="text-sm font-semibold text-neutral-800 uppercase tracking-wider leading-relaxed">
+          Selvedge Denim <br/>Trucker Jacket
+        </h3>
+        <p class="text-xl font-medium text-neutral-950 lining-nums tracking-tight">$180</p>
+      </div>
+    </div>
+
+    <div class="group cursor-pointer">
+      <div class="relative overflow-hidden aspect-[3/4] rounded-sm mb-5">
+        <img 
+          src="https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?q=80&w=600&auto=format&fit=crop" 
+          alt="Elegant Summer Dress" 
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <button class="w-full bg-white text-neutral-950 py-3 text-xs font-bold uppercase tracking-widest rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+            Add to Bag
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-between items-start gap-4">
+        <h3 class="text-sm font-semibold text-neutral-800 uppercase tracking-wider leading-relaxed">
+          Silk Blend <br/>Midi Summer Dress
+        </h3>
+        <p class="text-xl font-medium text-neutral-950 lining-nums tracking-tight">$210</p>
+      </div>
+    </div>
+
+    <div class="group cursor-pointer">
+      <div class="relative overflow-hidden aspect-[3/4] rounded-sm mb-5">
+        <img 
+          src="https://images.unsplash.com/photo-1536766820879-059fec98ec0a?q=80&w=600&auto=format&fit=crop" 
+          alt="Heavyweight Hoodie" 
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <button class="w-full bg-white text-neutral-950 py-3 text-xs font-bold uppercase tracking-widest rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+            Add to Bag
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-between items-start gap-4">
+        <h3 class="text-sm font-semibold text-neutral-800 uppercase tracking-wider leading-relaxed">
+          Heavyweight French Terry <br/>Hoodie
+        </h3>
+        <p class="text-xl font-medium text-neutral-950 lining-nums tracking-tight">$110</p>
+      </div>
+    </div>
+
+    <div class="group cursor-pointer">
+      <div class="relative overflow-hidden aspect-[3/4] rounded-sm mb-5">
+        <img 
+          src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0?q=80&w=600&auto=format&fit=crop" 
+          alt="Luxury Formal Suit" 
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <button class="w-full bg-white text-neutral-950 py-3 text-xs font-bold uppercase tracking-widest rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+            Add to Bag
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-between items-start gap-4">
+        <h3 class="text-sm font-semibold text-neutral-800 uppercase tracking-wider leading-relaxed">
+          Italian Wool <br/>Slim-Fit Suit
+        </h3>
+        <p class="text-xl font-medium text-neutral-950 lining-nums tracking-tight">$750</p>
+      </div>
+    </div>
+
+    <div class="group cursor-pointer">
+      <div class="relative overflow-hidden aspect-[3/4] rounded-sm mb-5">
+        <img 
+          src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=600&auto=format&fit=crop" 
+          alt="Premium Leather Sneakers" 
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+          <button class="w-full bg-white text-neutral-950 py-3 text-xs font-bold uppercase tracking-widest rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+            Add to Bag
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-between items-start gap-4">
+        <h3 class="text-sm font-semibold text-neutral-800 uppercase tracking-wider leading-relaxed">
+          Classic White <br/>Leather Sneakers
+        </h3>
+        <p class="text-xl font-medium text-neutral-950 lining-nums tracking-tight">$145</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: COLLECTION -->
+<section id="Collection"  class="py-24 px-6 md:px-12 bg-[#050505]">
+  <div class="max-w-7xl mx-auto mb-16 text-center">
+    <h2 class="text-xs uppercase tracking-[0.5em] text-indigo-500 font-bold mb-4">Curated Categories</h2>
+    <p class="text-4xl md:text-6xl font-extrabold text-white tracking-tighter">Explore the <span class="italic font-light text-zinc-400">Collections</span></p>
+  </div>
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[800px]">
+    
+    <div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-2xl cursor-pointer">
+      <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?q=80&w=1200&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt="Men">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-8">
+        <h3 class="text-white text-3xl font-black uppercase tracking-tighter">Men Fashion</h3>
+        <p class="text-zinc-400 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Shop the look →</p>
+      </div>
+    </div>
+
+    <div class="md:col-span-2 group relative overflow-hidden rounded-2xl cursor-pointer">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt="Women">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-8">
+        <h3 class="text-white text-3xl font-black uppercase tracking-tighter">Women Fashion</h3>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl cursor-pointer">
+      <img src="https://i.pinimg.com/1200x/01/3c/4a/013c4a43dde941384f53b9b6e5aa6052.jpg" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt="Kids">
+      <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px] group-hover:backdrop-blur-0 transition-all duration-500 flex items-center justify-center">
+        <h3 class="text-white text-xl font-bold uppercase tracking-widest text-center px-4">Kids Wear</h3>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl cursor-pointer">
+      <img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt="Accessories">
+      <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px] group-hover:backdrop-blur-0 transition-all duration-500 flex items-center justify-center">
+        <h3 class="text-white text-xl font-bold uppercase tracking-widest text-center px-4">Accessories</h3>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+    <div class="h-64 group relative overflow-hidden rounded-2xl cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover transition-all duration-700 group-hover:brightness-50">
+        <div class="absolute inset-0 flex items-center justify-center border-2 border-white/0 group-hover:border-white/20 m-4 transition-all duration-500">
+            <h3 class="text-white text-2xl font-light tracking-[0.3em] uppercase">Winter Collection</h3>
+        </div>
+    </div>
+    <div class="h-64 group relative overflow-hidden rounded-2xl cursor-pointer">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover transition-all duration-700 group-hover:brightness-50">
+        <div class="absolute inset-0 flex items-center justify-center border-2 border-white/0 group-hover:border-white/20 m-4 transition-all duration-500">
+            <h3 class="text-white text-2xl font-light tracking-[0.3em] uppercase">Summer Collection</h3>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: ABOUT -->
+<section class="relative py-24 md:py-32 overflow-hidden bg-white">
+  
+  <div class="absolute inset-0 opacity-40 mix-blend-multiply grain-bg"></div>
+
+  <div class="container mx-auto px-6 md:px-12 grid md:grid-cols-2 items-center gap-16 lg:gap-24 relative z-10">
+    
+    <div class="relative group order-2 md:order-1">
+      <div class="absolute -top-8 -left-8 w-24 h-24 bg-indigo-100 rounded-full blur-3xl opacity-60 group-hover:scale-125 transition-transform duration-700"></div>
+      
+      <div class="relative aspect-[5/6] rounded-sm overflow-hidden border-[12px] border-white shadow-2xl shadow-neutral-200">
+        <img 
+          src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=800&auto=format&fit=crop" 
+          alt="Curated style moodboard" 
+          class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center p-8">
+            <p class="text-white text-xs uppercase tracking-[0.4em] font-bold text-center border-t border-b border-white/40 py-4">Est. 2024</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-8 order-1 md:order-2">
+      <div class="flex items-center gap-4">
+        <span class="w-10 h-px bg-neutral-300"></span>
+        <h2 class="text-xs uppercase tracking-[0.6em] text-neutral-500 font-bold">
+          Our Narrative
+        </h2>
+      </div>
+
+      <h3 class="text-4xl md:text-5xl font-extrabold text-neutral-950 tracking-tighter leading-[1.1]">
+        Elevating the <br/> Everyday <span class="text-indigo-600">Essential</span>
+      </h3>
+
+      <div class="space-y-5 border-l-2 border-indigo-100 pl-8 ml-1">
+        <p class="text-neutral-700 text-lg leading-relaxed font-light">
+          We curate modern, stylish, and high-quality clothing designed for the contemporary wardrobe. Our collections blend enduring elegance with seasonal functionality.
+        </p>
+        <p class="text-neutral-700 text-lg leading-relaxed font-light">
+          Our mission transcends fabric and thread; we are dedicated to bringing unwavering confidence and refined comfort to your daily expression through fashion.
+        </p>
+      </div>
+
+      <div class="pt-6">
+        <a href="#" class="inline-flex items-center gap-3 group">
+          <span class="text-sm font-bold uppercase tracking-widest text-neutral-950">Learn Our Process</span>
+          <span class="w-10 h-10 rounded-full border border-neutral-200 flex items-center justify-center group-hover:bg-indigo-600 group-hover:border-indigo-600 transition-all duration-300 group-hover:translate-x-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-neutral-950 group-hover:text-white transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .grain-bg {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3%3Cfilter id='noiseFilter'%3%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3%3C/filter%3%3%3Crect width='100%' height='100%' filter='url(%23noiseFilter)'/%3%3C/svg%3%3C");
+  }
+</style>
+<!-- SECTION 4: OFFERS -->
+<section class="py-20 px-6 bg-black text-white text-center">
+  <h2 class="text-3xl font-bold mb-4">Special Offer</h2>
+  <p class="mb-6">Get 30% off on all items</p>
+  <button class="px-6 py-3 bg-white text-black rounded-full">Shop Now</button>
+</section>
+
+<!-- SECTION 5: TESTIMONIALS -->
+<section class="py-24 px-6 md:px-12 bg-neutral-50 overflow-hidden">
+  <div class="max-w-7xl mx-auto">
+    
+    <div class="text-center mb-16 space-y-4">
+      <h2 class="text-xs uppercase tracking-[0.4em] text-indigo-600 font-black">Testimonials</h2>
+      <p class="text-4xl md:text-5xl font-extrabold text-neutral-900 tracking-tighter">
+        Voices of <span class="italic font-light text-neutral-500">StyleHub</span>
+      </p>
+      <div class="flex justify-center gap-1">
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <div class="group bg-white border border-neutral-100 p-8 rounded-2xl shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://i.pravatar.cc/150?u=1" class="w-12 h-12 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" alt="User">
+          <div>
+            <h4 class="font-bold text-neutral-900 text-sm italic uppercase tracking-wider">Sarah J.</h4>
+            <p class="text-xs text-neutral-400">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-neutral-600 leading-relaxed font-light">"The quality of the linen blend shirt is unlike anything I've bought online. It feels **truly premium** and fits perfectly."</p>
+        <div class="mt-6 text-indigo-500 font-bold text-xs uppercase tracking-widest">Amazing quality!</div>
+      </div>
+
+      <div class="group bg-neutral-900 p-8 rounded-2xl shadow-xl transition-all duration-500 hover:-translate-y-2">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://i.pravatar.cc/150?u=2" class="w-12 h-12 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" alt="User">
+          <div>
+            <h4 class="font-bold text-white text-sm italic uppercase tracking-wider">Mark R.</h4>
+            <p class="text-xs text-neutral-500">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-neutral-400 leading-relaxed font-light">"Minimalist aesthetics and maximalist comfort. I loved the designs from the moment I unboxed them. **StyleHub** is my new favorite."</p>
+        <div class="mt-6 text-white font-bold text-xs uppercase tracking-widest">Loved the designs!</div>
+      </div>
+
+      <div class="group bg-white border border-neutral-100 p-8 rounded-2xl shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://i.pravatar.cc/150?u=3" class="w-12 h-12 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" alt="User">
+          <div>
+            <h4 class="font-bold text-neutral-900 text-sm italic uppercase tracking-wider">Elena W.</h4>
+            <p class="text-xs text-neutral-400">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-neutral-600 leading-relaxed font-light">"Ordered on Tuesday, arrived on Thursday. **Fast delivery** and the packaging was absolutely beautiful. Highly recommend!"</p>
+        <div class="mt-6 text-indigo-500 font-bold text-xs uppercase tracking-widest">Fast delivery!</div>
+      </div>
+
+      <div class="group bg-white border border-neutral-100 p-8 rounded-2xl shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://i.pravatar.cc/150?u=4" class="w-12 h-12 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" alt="User">
+          <div>
+            <h4 class="font-bold text-neutral-900 text-sm italic uppercase tracking-wider">James T.</h4>
+            <p class="text-xs text-neutral-400">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-neutral-600 leading-relaxed font-light">"Great service! They helped me exchange my size without any hassle. Exceptional customer support from the team."</p>
+        <div class="mt-6 text-indigo-500 font-bold text-xs uppercase tracking-widest">Great service!</div>
+      </div>
+
+      <div class="group bg-white border border-neutral-100 p-8 rounded-2xl shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://i.pravatar.cc/150?u=5" class="w-12 h-12 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" alt="User">
+          <div>
+            <h4 class="font-bold text-neutral-900 text-sm italic uppercase tracking-wider">Sophia L.</h4>
+            <p class="text-xs text-neutral-400">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-neutral-600 leading-relaxed font-light">"I've shared this store with all my friends. Highly recommend if you are looking for that chic, effortless look."</p>
+        <div class="mt-6 text-indigo-500 font-bold text-xs uppercase tracking-widest">Highly recommend!</div>
+      </div>
+
+      <div class="group bg-white border border-neutral-100 p-8 rounded-2xl shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://i.pravatar.cc/150?u=6" class="w-12 h-12 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" alt="User">
+          <div>
+            <h4 class="font-bold text-neutral-900 text-sm italic uppercase tracking-wider">David K.</h4>
+            <p class="text-xs text-neutral-400">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-neutral-600 leading-relaxed font-light">"Best store for premium staples. I literally don't shop anywhere else for my basics anymore. A solid 10/10."</p>
+        <div class="mt-6 text-indigo-500 font-bold text-xs uppercase tracking-widest">Best store!</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: CONTACT -->
+<footer  id="Contact" class="bg-[#080808] text-white pt-24 pb-12 px-6 md:px-12 border-t border-zinc-900">
+  <div class="max-w-7xl mx-auto">
+    
+    <div class="grid lg:grid-cols-2 gap-16 mb-20">
+      <div class="space-y-8">
+        <h1 class="text-4xl font-black tracking-tighter uppercase">
+          Style<span class="text-indigo-500">Hub</span>
+        </h1>
+        <p class="text-zinc-500 max-w-sm text-lg leading-relaxed">
+          Crafting the future of fashion with a commitment to quality, sustainability, and timeless elegance.
+        </p>
+        <div class="flex gap-6">
+          <a href="#" class="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+            <span class="text-xs font-bold">IG</span>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+            <span class="text-xs font-bold">TW</span>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+            <span class="text-xs font-bold">FB</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <h4 class="text-xs uppercase tracking-[0.4em] font-bold text-zinc-400">Join the Inner Circle</h4>
+        <p class="text-zinc-500 text-sm">Subscribe to receive early access to new drops and editorial content.</p>
+        <form class="relative group">
+          <input 
+            type="email" 
+            placeholder="Email Address" 
+            class="w-full bg-transparent border-b border-zinc-800 py-4 outline-none focus:border-white transition-colors duration-500 text-sm tracking-widest uppercase"
+          >
+          <button class="absolute right-0 bottom-4 text-xs font-black uppercase tracking-widest text-indigo-500 hover:text-white transition-colors">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-12 border-t border-zinc-900 pt-16 pb-16">
+      <div class="space-y-4">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-white">Collections</h5>
+        <ul class="space-y-2 text-sm text-zinc-500">
+          <li><a href="#" class="hover:text-white transition-colors">Men's Edition</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Women's Edition</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Limited Series</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="space-y-4">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-white">Company</h5>
+        <ul class="space-y-2 text-sm text-zinc-500">
+          <li><a href="#" class="hover:text-white transition-colors">Our Story</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Sustainability</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Journal</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+        </ul>
+      </div>
+      <div class="space-y-4">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-white">Support</h5>
+        <ul class="space-y-2 text-sm text-zinc-500">
+          <li><a href="#" class="hover:text-white transition-colors">Shipping</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Returns</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="space-y-4">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-white">Legal</h5>
+        <ul class="space-y-2 text-sm text-zinc-500">
+          <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-zinc-900 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-[10px] uppercase tracking-widest text-zinc-600">
+        © 2026 STYLEHUB GLOBAL. ALL RIGHTS RESERVED.
+      </p>
+      <p class="text-[10px] uppercase tracking-widest text-zinc-600">
+        DESIGNED BY <span class="text-zinc-400">LUXE STUDIOS</span>
+      </p>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
